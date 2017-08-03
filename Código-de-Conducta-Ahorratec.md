@@ -1,6 +1,3 @@
-
-#Código de Conducta Ahorratec
-
 ## Nuestro compromiso
 
 En el interés de fomentar una comunidad abierta y acogedora, nosotros como contribuyentes y administradores nos comprometemos a hacer de la participación en **Ahorratec** nuestra comunidad una experiencia libre de acoso para todos, independientemente de la edad, dimensión corporal, discapacidad, etnia, identidad y expresión de género, nivel de experiencia, nacionalidad, apariencia física, raza, religión, identidad u orientación sexual. 
@@ -29,7 +26,7 @@ Ejemplos de comportamiento que contribuyen a crear un ambiente positivo:
 * Abogar por, o alentar, cualquiera de los comportamientos anteriores.
 * Otros tipos de conducta que pudieran considerarse inapropiadas en un entorno profesional.
 
-##Consecuencias del comportamiento inaceptable
+## Consecuencias del comportamiento inaceptable
 
 El comportamiento inaceptable no será tolerado, incluidos los patrocinadores, administradores y contribuidores del proyecto.
 
