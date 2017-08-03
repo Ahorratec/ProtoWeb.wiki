@@ -3,7 +3,7 @@
 En el interés de fomentar una comunidad abierta y acogedora, nosotros como contribuyentes y administradores nos comprometemos a hacer de la participación en **Ahorratec** nuestra comunidad una experiencia libre de acoso para todos, independientemente de la edad, dimensión corporal, discapacidad, etnia, identidad y expresión de género, nivel de experiencia, nacionalidad, apariencia física, raza, religión, identidad u orientación sexual. 
 
 **La participación en este proyecto implica la aceptación de este código de conducta y a la 
-[Política de privacidad de Ahorratec]( https://www.ahorratec.org/pdf/privacidad.pdf)**, invitamos a todos los participantes en **Ahorratec** a apoyarnos en crear y actitudes positivas para todos 
+[Política de privacidad de Ahorratec]( https://github.com/Ahorratec/ProtoWeb/blob/master/pdf/privacidad.pdf)**, invitamos a todos los participantes en **Ahorratec** a apoyarnos en crear y actitudes positivas para todos 
 
 ## Comportamiento esperado
 
